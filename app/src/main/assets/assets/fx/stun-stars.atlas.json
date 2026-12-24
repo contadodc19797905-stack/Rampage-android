@@ -1,0 +1,440 @@
+{
+  "frames": {
+    "stun-stars-0": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    },
+    "stun-stars-1": {
+      "frame": {
+        "x": 48,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    },
+    "stun-stars-2": {
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    },
+    "stun-stars-3": {
+      "frame": {
+        "x": 144,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    },
+    "stun-stars-4": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    },
+    "stun-stars-5": {
+      "frame": {
+        "x": 240,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    },
+    "stun-stars-6": {
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    },
+    "stun-stars-7": {
+      "frame": {
+        "x": 336,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    },
+    "stun-stars-8": {
+      "frame": {
+        "x": 0,
+        "y": 32,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    },
+    "stun-stars-9": {
+      "frame": {
+        "x": 48,
+        "y": 32,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    },
+    "stun-stars-10": {
+      "frame": {
+        "x": 96,
+        "y": 32,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    },
+    "stun-stars-11": {
+      "frame": {
+        "x": 144,
+        "y": 32,
+        "w": 48,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 32
+      },
+      "duration": 80,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchor": {
+        "x": 0.5,
+        "y": 0.46875
+      },
+      "anchorPx": {
+        "x": 24,
+        "y": 15
+      }
+    }
+  },
+  "animations": {
+    "stun-stars": {
+      "frames": [
+        "stun-stars-0",
+        "stun-stars-1",
+        "stun-stars-2",
+        "stun-stars-3",
+        "stun-stars-4",
+        "stun-stars-5",
+        "stun-stars-6",
+        "stun-stars-7",
+        "stun-stars-8",
+        "stun-stars-9",
+        "stun-stars-10",
+        "stun-stars-11"
+      ],
+      "loop": true,
+      "duration": 960
+    }
+  },
+  "meta": {
+    "app": "Pixelbolt",
+    "version": "1",
+    "image": "stun-stars.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 384,
+      "h": 64
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "stun-stars",
+        "from": 0,
+        "to": 11,
+        "direction": "forward",
+        "loop": true
+      }
+    ]
+  }
+}

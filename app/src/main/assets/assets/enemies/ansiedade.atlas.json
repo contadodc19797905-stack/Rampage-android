@@ -1,0 +1,248 @@
+{
+  "frames": {
+    "idle-a": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 42
+      },
+      "duration": 240
+    },
+    "idle-b": {
+      "frame": {
+        "x": 46,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 42
+      },
+      "duration": 240
+    },
+    "atk-a": {
+      "frame": {
+        "x": 92,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 42
+      },
+      "duration": 200
+    },
+    "atk-b": {
+      "frame": {
+        "x": 138,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 42
+      },
+      "duration": 200
+    },
+    "dead": {
+      "frame": {
+        "x": 184,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 42
+      },
+      "duration": 400
+    },
+    "move-a": {
+      "frame": {
+        "x": 230,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 42
+      },
+      "duration": 180
+    },
+    "move-b": {
+      "frame": {
+        "x": 276,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 42
+      },
+      "duration": 180
+    },
+    "hurt": {
+      "frame": {
+        "x": 322,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 46,
+        "h": 42
+      },
+      "sourceSize": {
+        "w": 46,
+        "h": 42
+      },
+      "duration": 180
+    }
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "idle-a",
+        "idle-b"
+      ],
+      "loop": true,
+      "duration": 480
+    },
+    "move": {
+      "frames": [
+        "move-a",
+        "move-b"
+      ],
+      "loop": true,
+      "duration": 360
+    },
+    "attack": {
+      "frames": [
+        "atk-a",
+        "atk-b",
+        "idle-a"
+      ],
+      "loop": false,
+      "duration": 640
+    },
+    "hurt": {
+      "frames": [
+        "hurt",
+        "idle-a"
+      ],
+      "loop": false,
+      "duration": 420
+    },
+    "dead": {
+      "frames": [
+        "dead"
+      ],
+      "loop": false,
+      "duration": 400
+    }
+  },
+  "meta": {
+    "app": "Pixelbolt",
+    "version": "1",
+    "image": "ansiedade.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 368,
+      "h": 42
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "idle",
+        "from": 0,
+        "to": 1,
+        "direction": "forward",
+        "loop": true
+      },
+      {
+        "name": "move",
+        "from": 5,
+        "to": 6,
+        "direction": "forward",
+        "loop": true
+      },
+      {
+        "name": "dead",
+        "from": 4,
+        "to": 4,
+        "direction": "forward",
+        "loop": false
+      }
+    ]
+  }
+}

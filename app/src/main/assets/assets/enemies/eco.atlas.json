@@ -1,0 +1,248 @@
+{
+  "frames": {
+    "idle-a": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 30
+      },
+      "duration": 240
+    },
+    "idle-b": {
+      "frame": {
+        "x": 30,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 30
+      },
+      "duration": 240
+    },
+    "atk-a": {
+      "frame": {
+        "x": 60,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 30
+      },
+      "duration": 200
+    },
+    "atk-b": {
+      "frame": {
+        "x": 90,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 30
+      },
+      "duration": 200
+    },
+    "dead": {
+      "frame": {
+        "x": 120,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 30
+      },
+      "duration": 400
+    },
+    "move-a": {
+      "frame": {
+        "x": 150,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 30
+      },
+      "duration": 180
+    },
+    "move-b": {
+      "frame": {
+        "x": 180,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 30
+      },
+      "duration": 180
+    },
+    "hurt": {
+      "frame": {
+        "x": 210,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 30,
+        "h": 30
+      },
+      "sourceSize": {
+        "w": 30,
+        "h": 30
+      },
+      "duration": 180
+    }
+  },
+  "animations": {
+    "idle": {
+      "frames": [
+        "idle-a",
+        "idle-b"
+      ],
+      "loop": true,
+      "duration": 480
+    },
+    "move": {
+      "frames": [
+        "move-a",
+        "move-b"
+      ],
+      "loop": true,
+      "duration": 360
+    },
+    "attack": {
+      "frames": [
+        "atk-a",
+        "atk-b",
+        "idle-a"
+      ],
+      "loop": false,
+      "duration": 640
+    },
+    "hurt": {
+      "frames": [
+        "hurt",
+        "idle-a"
+      ],
+      "loop": false,
+      "duration": 420
+    },
+    "dead": {
+      "frames": [
+        "dead"
+      ],
+      "loop": false,
+      "duration": 400
+    }
+  },
+  "meta": {
+    "app": "Pixelbolt",
+    "version": "1",
+    "image": "eco.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 240,
+      "h": 30
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "idle",
+        "from": 0,
+        "to": 1,
+        "direction": "forward",
+        "loop": true
+      },
+      {
+        "name": "move",
+        "from": 5,
+        "to": 6,
+        "direction": "forward",
+        "loop": true
+      },
+      {
+        "name": "dead",
+        "from": 4,
+        "to": 4,
+        "direction": "forward",
+        "loop": false
+      }
+    ]
+  }
+}

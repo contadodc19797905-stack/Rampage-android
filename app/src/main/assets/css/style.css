@@ -1,0 +1,7 @@
+html,body{margin:0;height:100%;background:#000;overflow:hidden;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+canvas{position:fixed;display:block;image-rendering:pixelated;touch-action:none}
+#rot{display:none;position:fixed;inset:0;background:#0b0714;color:#f4d8ff;font:bold 22px monospace;flex-direction:column;gap:22px;align-items:center;justify-content:center;text-align:center;z-index:9;padding:20px}
+#rot button{font:bold 16px monospace;color:#fff;background:#33245e;border:2px solid #d9b8ff;padding:12px 18px;border-radius:6px}
+@media (orientation:portrait){#rot{display:flex}}
+body.force #rot{display:none!important}
+#err{display:none;position:fixed;left:0;right:0;bottom:0;z-index:10;max-height:40%;overflow:auto;background:rgba(40,0,10,.92);color:#ffb3c0;font:12px monospace;padding:8px;white-space:pre-wrap;pointer-events:none}

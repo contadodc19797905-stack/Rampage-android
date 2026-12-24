@@ -1,0 +1,4 @@
+RP.scenes.pause={music:'pause',enter:function(a){this.ph=a&&a.ph;RP.In.mode='none'},
+draw:function(c){var W=RP.W,H=RP.H,U=RP.UI,x=W/2-150,y=70,me=this;c.fillStyle='rgba(0,0,0,.6)';c.fillRect(0,0,W,H);U.panel(c,x-20,y-30,340,H-80,.95);U.text(c,'Pausa',W/2,y+4,26,'#ffd6f0','center');
+ var B=[['Continuar',function(){RP.SM.pop()}],['Diário de Viagem',function(){RP.SM.push('journal')}],['Status e Itens',function(){if(RP.scenes.menu)RP.SM.push('menu');else U.toast('Menu ainda não instalado')}],['Salvar',function(){if(RP.G){RP.Store.save();U.toast('Jogo salvo')}else U.toast('Nada para salvar')}],['Opções',function(){RP.SM.push('options')}],[me.ph?'Abandonar fase':'Menu principal',function(){RP.SM.go(me.ph?'overworld':'title')}]];
+ B.forEach(function(b,i){if(U.btn(c,b[0],x,y+24+i*62,300,50))b[1]()});if(RP.In.p('pause'))RP.SM.pop()}};
